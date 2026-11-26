@@ -1,0 +1,6 @@
+{
+  "name": "Terravale",
+  "description": "A low-poly 3D city building game where you design neighborhoods, infrastructure, and services driven by your residents' needs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
